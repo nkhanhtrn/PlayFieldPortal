@@ -5,6 +5,8 @@ All notable changes to Play Field Portal are documented here. This project follo
 
 ## [Unreleased]
 
+## [1.3.7] - 2026-11-26
+
 ### Added
 - **The ScreenScraper developer pair can now be entered in the app** (Settings ▸ Library ▸
   Artwork ▸ ScreenScraper developer pair). A build that ships without the pair compiled in (this
